@@ -1,0 +1,998 @@
+{
+    "meta": {
+      "script_title": "【Type A】抢亲变送亲？女将军反手扛走纨绔夫君",
+      "total_duration_ms": 227880,
+      "total_duration_readable": "3分47秒",
+      "tts_speech_rate": "8字/秒",
+      "timeline_note": "所有时间均为归零后的相对时间(ms)"
+    },
+    "tts_script": [
+      {
+        "seq": 1,
+        "beat": "Hook (Beat 31)",
+        "entries": [
+          {
+            "start_ms": 0,
+            "end_ms": 1520,
+            "type": "narrative",
+            "duration_ms": 1520,
+            "max_chars": 12,
+            "content": "【旁白】注意看，这双红绣鞋踩的不是红毯"
+          },
+          {
+            "start_ms": 1520,
+            "end_ms": 3640,
+            "type": "narrative",
+            "duration_ms": 2120,
+            "max_chars": 17,
+            "content": "【旁白】而是京城有史以来最离谱的反向抢亲现场"
+          },
+          {
+            "start_ms": 3640,
+            "end_ms": 5040,
+            "type": "narrative",
+            "duration_ms": 1400,
+            "max_chars": 11,
+            "content": "【旁白】第一纨绔，毫无招架之力"
+          },
+          {
+            "start_ms": 5040,
+            "end_ms": 7120,
+            "type": "narrative",
+            "duration_ms": 2080,
+            "max_chars": 16,
+            "content": "【旁白】被女将军像扛麻袋一样直接打包带走"
+          },
+          {
+            "start_ms": 7200,
+            "end_ms": 8080,
+            "type": "original_sound",
+            "content": "{{原声|7200|8080|放小爷下来！}}"
+          },
+          {
+            "start_ms": 8080,
+            "end_ms": 8480,
+            "type": "narrative",
+            "duration_ms": 400,
+            "max_chars": 3,
+            "content": "【旁白】放不了"
+          },
+          {
+            "start_ms": 8480,
+            "end_ms": 11600,
+            "type": "original_sound",
+            "content": "{{原声|8480|11600|谢栖月 你敢这么对我 看我爹娘不打死你}}"
+          },
+          {
+            "start_ms": 11600,
+            "end_ms": 12599,
+            "type": "narrative",
+            "duration_ms": 999,
+            "max_chars": 8,
+            "content": "【旁白】还搬救兵呢这位"
+          },
+          {
+            "start_ms": 12599,
+            "end_ms": 13760,
+            "type": "narrative",
+            "duration_ms": 1161,
+            "max_chars": 9,
+            "content": "【旁白】晏府大门一开恭迎进门"
+          },
+          {
+            "start_ms": 13760,
+            "end_ms": 16800,
+            "type": "narrative",
+            "duration_ms": 3040,
+            "max_chars": 24,
+            "content": "【旁白】女将军抱着纨绔少爷大步跨过门槛，这排面比迎亲还隆重"
+          },
+          {
+            "start_ms": 16800,
+            "end_ms": 17780,
+            "type": "narrative",
+            "duration_ms": 980,
+            "max_chars": 8,
+            "content": "【旁白】往地上一放，来了句"
+          },
+          {
+            "start_ms": 17780,
+            "end_ms": 18900,
+            "type": "original_sound",
+            "content": "{{原声|17780|18900|你死定了}}"
+          },
+          {
+            "start_ms": 18900,
+            "end_ms": 19440,
+            "type": "narrative",
+            "duration_ms": 540,
+            "max_chars": 4,
+            "content": "【旁白】好家伙"
+          }
+        ]
+      },
+      {
+        "seq": 2,
+        "beat": "Transition",
+        "entries": [
+          {
+            "start_ms": 19440,
+            "end_ms": 21440,
+            "type": "narrative",
+            "duration_ms": 2000,
+            "max_chars": 16,
+            "content": "【旁白】事情是这样的，十五分钟前——"
+          }
+        ]
+      },
+      {
+        "seq": 3,
+        "beat": "Body (Beat 15) - 抢亲队伍登场",
+        "entries": [
+          {
+            "start_ms": 21440,
+            "end_ms": 24840,
+            "type": "narrative",
+            "duration_ms": 3400,
+            "max_chars": 27,
+            "content": "【旁白】京城第一纨绔晏书澜，骑着大白马带着抢亲队伍，高调杀进婚礼现场"
+          }
+        ]
+      },
+      {
+        "seq": 4,
+        "beat": "Body (Beat 16) - 谢栖月轿内分析",
+        "entries": [
+          {
+            "start_ms": 24840,
+            "end_ms": 26340,
+            "type": "narrative",
+            "duration_ms": 1500,
+            "max_chars": 12,
+            "content": "【旁白】花轿里的新娘，眼皮都没抬"
+          },
+          {
+            "start_ms": 26340,
+            "end_ms": 31880,
+            "type": "narrative",
+            "duration_ms": 5540,
+            "max_chars": 44,
+            "content": "【旁白】路人都在议论，说这晏世子跟赵公子是死对头，赵公子今天大婚，这纨绔百分百是来砸场子的"
+          }
+        ]
+      },
+      {
+        "seq": 5,
+        "beat": "Body (Beat 17) - 纨绔装扮细节",
+        "entries": [
+          {
+            "start_ms": 31880,
+            "end_ms": 34400,
+            "type": "narrative",
+            "duration_ms": 2520,
+            "max_chars": 20,
+            "content": "【旁白】你看这行头，十根手指宝石戒指全戴满，腰间还别着本书"
+          },
+          {
+            "start_ms": 34400,
+            "end_ms": 36920,
+            "type": "narrative",
+            "duration_ms": 2520,
+            "max_chars": 20,
+            "content": "【旁白】漫天花瓣配白马游街，这不是抢亲，这是来走红毯的"
+          },
+          {
+            "start_ms": 36920,
+            "end_ms": 39400,
+            "type": "narrative",
+            "duration_ms": 2480,
+            "max_chars": 20,
+            "content": "【旁白】画面一亮，京城第一纨绔，行走的炫富现场"
+          }
+        ]
+      },
+      {
+        "seq": 6,
+        "beat": "Body (Beat 18) - 谢栖月等待",
+        "entries": [
+          {
+            "start_ms": 39400,
+            "end_ms": 40440,
+            "type": "narrative",
+            "duration_ms": 1040,
+            "max_chars": 8,
+            "content": "【旁白】轿中人岿然不动"
+          }
+        ]
+      },
+      {
+        "seq": 7,
+        "beat": "Body (Beat 19) - 下马喊话",
+        "entries": [
+          {
+            "start_ms": 40440,
+            "end_ms": 44400,
+            "type": "narrative",
+            "duration_ms": 3960,
+            "max_chars": 31,
+            "content": "【旁白】纨绔少爷优雅翻身下马，手持一把写着抢亲的折扇，大步走上前"
+          },
+          {
+            "start_ms": 44400,
+            "end_ms": 45910,
+            "type": "narrative",
+            "duration_ms": 1510,
+            "max_chars": 12,
+            "content": "【旁白】张口就是一句——"
+          },
+          {
+            "start_ms": 45910,
+            "end_ms": 48070,
+            "type": "original_sound",
+            "content": "{{原声|45910|48070|前面的美娇娘听好了}}"
+          },
+          {
+            "start_ms": 48990,
+            "end_ms": 50510,
+            "type": "original_sound",
+            "content": "{{原声|48990|50510|爷来抢个亲}}"
+          },
+          {
+            "start_ms": 50510,
+            "end_ms": 52680,
+            "type": "narrative",
+            "duration_ms": 2170,
+            "max_chars": 17,
+            "content": "【旁白】哟，这气势，没把自己当外人啊"
+          }
+        ]
+      },
+      {
+        "seq": 8,
+        "beat": "Body (Beat 20) - 隔帘对话",
+        "entries": [
+          {
+            "start_ms": 52680,
+            "end_ms": 55370,
+            "type": "narrative",
+            "duration_ms": 2690,
+            "max_chars": 21,
+            "content": "【旁白】纨绔少爷直接朝花轿走去，一路上嚣张到了极点"
+          },
+          {
+            "start_ms": 55370,
+            "end_ms": 57450,
+            "type": "narrative",
+            "duration_ms": 2080,
+            "max_chars": 16,
+            "content": "【旁白】旁边的侍女海棠手按剑柄，警惕万分"
+          },
+          {
+            "start_ms": 57450,
+            "end_ms": 60730,
+            "type": "narrative",
+            "duration_ms": 3280,
+            "max_chars": 26,
+            "content": "【旁白】谢栖月隔着珠帘看着他，面不改色，仿佛在看一场好戏"
+          },
+          {
+            "start_ms": 60730,
+            "end_ms": 62650,
+            "type": "narrative",
+            "duration_ms": 1920,
+            "max_chars": 15,
+            "content": "【旁白】可这纨绔是故意来搅局的"
+          },
+          {
+            "start_ms": 62650,
+            "end_ms": 66210,
+            "type": "original_sound",
+            "content": "{{原声|62650|66210|爷就来个假抢亲 给他添添堵}}"
+          },
+          {
+            "start_ms": 66210,
+            "end_ms": 66360,
+            "type": "narrative",
+            "duration_ms": 150,
+            "max_chars": 0,
+            "content": ""
+          }
+        ]
+      },
+      {
+        "seq": 9,
+        "beat": "Body (Beat 21) - 挑衅求婚",
+        "entries": [
+          {
+            "start_ms": 66360,
+            "end_ms": 69360,
+            "type": "narrative",
+            "duration_ms": 3000,
+            "max_chars": 24,
+            "content": "【旁白】纨绔凑到轿帘前一看，哟，竟然被美到愣了一下"
+          },
+          {
+            "start_ms": 69360,
+            "end_ms": 73860,
+            "type": "narrative",
+            "duration_ms": 4500,
+            "max_chars": 36,
+            "content": "【旁白】但他嘴上可不饶人，一边打量一边评价，眼神里全是纨绔特有的欠揍劲儿"
+          },
+          {
+            "start_ms": 73860,
+            "end_ms": 74900,
+            "type": "original_sound",
+            "content": "{{原声|73860|74900|是个美人}}"
+          },
+          {
+            "start_ms": 74900,
+            "end_ms": 75540,
+            "type": "narrative",
+            "duration_ms": 640,
+            "max_chars": 5,
+            "content": "【旁白】然后话锋一转"
+          },
+          {
+            "start_ms": 75540,
+            "end_ms": 79380,
+            "type": "original_sound",
+            "content": "{{原声|75540|79380|可惜是个瞎子 居然看上了赵怀瑾}}"
+          },
+          {
+            "start_ms": 79380,
+            "end_ms": 81510,
+            "type": "narrative",
+            "duration_ms": 2130,
+            "max_chars": 17,
+            "content": "【旁白】谢栖月全程没搭理他，他反而更来劲了"
+          },
+          {
+            "start_ms": 81510,
+            "end_ms": 81830,
+            "type": "original_sound",
+            "content": "{{原声|81510|81830|不如}}"
+          },
+          {
+            "start_ms": 83630,
+            "end_ms": 84790,
+            "type": "original_sound",
+            "content": "{{原声|83630|84790|嫁给小爷}}"
+          },
+          {
+            "start_ms": 84790,
+            "end_ms": 85560,
+            "type": "narrative",
+            "duration_ms": 770,
+            "max_chars": 6,
+            "content": "【旁白】自我感觉良好"
+          }
+        ]
+      },
+      {
+        "seq": 10,
+        "beat": "Body (Beat 22) - 闪回前世",
+        "entries": [
+          {
+            "start_ms": 85560,
+            "end_ms": 86640,
+            "type": "narrative",
+            "duration_ms": 1080,
+            "max_chars": 8,
+            "content": "【旁白】就在这时她想起来了"
+          },
+          {
+            "start_ms": 86640,
+            "end_ms": 89120,
+            "type": "narrative",
+            "duration_ms": 2480,
+            "max_chars": 20,
+            "content": "【旁白】前世就是因为这家伙抢亲耽误了吉时"
+          },
+          {
+            "start_ms": 89120,
+            "end_ms": 91680,
+            "type": "narrative",
+            "duration_ms": 2560,
+            "max_chars": 20,
+            "content": "【旁白】等她赶回去的时候，新房里的画面让她彻底寒了心"
+          },
+          {
+            "start_ms": 91680,
+            "end_ms": 93640,
+            "type": "original_sound",
+            "content": "{{原声|91680|93640|丫鬟已和我的夫婿滚在一起}}"
+          },
+          {
+            "start_ms": 93640,
+            "end_ms": 95910,
+            "type": "narrative",
+            "duration_ms": 2270,
+            "max_chars": 18,
+            "content": "【旁白】大婚之夜，亲眼目睹丈夫和丫鬟不忠"
+          },
+          {
+            "start_ms": 95910,
+            "end_ms": 97800,
+            "type": "narrative",
+            "duration_ms": 1890,
+            "max_chars": 15,
+            "content": "【旁白】重活一世，这笔账该怎么算？"
+          }
+        ]
+      },
+      {
+        "seq": 11,
+        "beat": "Body (Beat 23) - 内心权衡",
+        "entries": [
+          {
+            "start_ms": 97800,
+            "end_ms": 97910,
+            "type": "narrative",
+            "duration_ms": 110,
+            "max_chars": 0,
+            "content": ""
+          },
+          {
+            "start_ms": 97910,
+            "end_ms": 100910,
+            "type": "original_sound",
+            "content": "{{原声|97910|100910|嫁给他的死对头似乎也不错}}"
+          },
+          {
+            "start_ms": 100910,
+            "end_ms": 102150,
+            "type": "narrative",
+            "duration_ms": 1240,
+            "max_chars": 10,
+            "content": "【旁白】这波操作堪称教科书级报复"
+          },
+          {
+            "start_ms": 102150,
+            "end_ms": 106310,
+            "type": "narrative",
+            "duration_ms": 4160,
+            "max_chars": 33,
+            "content": "【旁白】而晏书澜那边呢，完全不知道自己即将从猎人变成猎物，嘴里还在碎碎念"
+          },
+          {
+            "start_ms": 106310,
+            "end_ms": 106640,
+            "type": "narrative",
+            "duration_ms": 330,
+            "max_chars": 3,
+            "content": "【旁白】嫁嫁嫁"
+          }
+        ]
+      },
+      {
+        "seq": 12,
+        "beat": "Body (Beat 24) - 觉得无趣想撤",
+        "entries": [
+          {
+            "start_ms": 106640,
+            "end_ms": 106670,
+            "type": "narrative",
+            "duration_ms": 30,
+            "max_chars": 0,
+            "content": ""
+          },
+          {
+            "start_ms": 106670,
+            "end_ms": 108950,
+            "type": "original_sound",
+            "content": "{{原声|106670|108950|吉时已过 玩得差不多了 撤}}"
+          },
+          {
+            "start_ms": 108950,
+            "end_ms": 110160,
+            "type": "narrative",
+            "duration_ms": 1210,
+            "max_chars": 10,
+            "content": "【旁白】这纨绔觉得无聊了，想开溜"
+          },
+          {
+            "start_ms": 110160,
+            "end_ms": 110920,
+            "type": "original_sound",
+            "content": "{{原声|110160|110920|不乐意啊}}"
+          },
+          {
+            "start_ms": 110920,
+            "end_ms": 113800,
+            "type": "narrative",
+            "duration_ms": 2880,
+            "max_chars": 23,
+            "content": "【旁白】还顺手把扇子往人家面前一递，一脸嫌弃"
+          },
+          {
+            "start_ms": 113800,
+            "end_ms": 115440,
+            "type": "original_sound",
+            "content": "{{原声|113800|115440|那就回去转告你家赵}}"
+          },
+          {
+            "start_ms": 115440,
+            "end_ms": 118520,
+            "type": "narrative",
+            "duration_ms": 3080,
+            "max_chars": 24,
+            "content": "【旁白】看着两人手共同握着扇子，气氛突然微妙了起来"
+          }
+        ]
+      },
+      {
+        "seq": 13,
+        "beat": "Body (Beat 25) - 我嫁！震惊全场",
+        "entries": [
+          {
+            "start_ms": 118520,
+            "end_ms": 118840,
+            "type": "narrative",
+            "duration_ms": 320,
+            "max_chars": 3,
+            "content": "【旁白】突然"
+          },
+          {
+            "start_ms": 118840,
+            "end_ms": 119960,
+            "type": "original_sound",
+            "content": "{{原声|118840|119960|谁说我不乐意}}"
+          },
+          {
+            "start_ms": 119960,
+            "end_ms": 120800,
+            "type": "narrative",
+            "duration_ms": 840,
+            "max_chars": 7,
+            "content": "【旁白】纨绔直接傻了"
+          },
+          {
+            "start_ms": 120800,
+            "end_ms": 121200,
+            "type": "original_sound",
+            "content": "{{原声|120800|121200|什么}}"
+          },
+          {
+            "start_ms": 121200,
+            "end_ms": 124000,
+            "type": "narrative",
+            "duration_ms": 2800,
+            "max_chars": 22,
+            "content": "【旁白】谢栖月缓缓拨开珠帘，手中握着一把匕首，眼神坚定"
+          },
+          {
+            "start_ms": 124000,
+            "end_ms": 124800,
+            "type": "original_sound",
+            "content": "{{原声|124000|124800|我说}}"
+          },
+          {
+            "start_ms": 124800,
+            "end_ms": 125720,
+            "type": "narrative",
+            "duration_ms": 920,
+            "max_chars": 7,
+            "content": "【旁白】两个字砸了下来"
+          },
+          {
+            "start_ms": 125720,
+            "end_ms": 126440,
+            "type": "original_sound",
+            "content": "{{原声|125720|126440|我嫁}}"
+          },
+          {
+            "start_ms": 126440,
+            "end_ms": 127480,
+            "type": "narrative",
+            "duration_ms": 1040,
+            "max_chars": 8,
+            "content": "【旁白】全场空气瞬间凝固"
+          }
+        ]
+      },
+      {
+        "seq": 14,
+        "beat": "Body (Beat 26) - 晏书澜慌了",
+        "entries": [
+          {
+            "start_ms": 127480,
+            "end_ms": 129930,
+            "type": "narrative",
+            "duration_ms": 2450,
+            "max_chars": 20,
+            "content": "【旁白】晏书澜彻底懵了，他只是来搅局的，这剧本不对啊"
+          },
+          {
+            "start_ms": 129930,
+            "end_ms": 130490,
+            "type": "original_sound",
+            "content": "{{原声|129930|130490|神经}}"
+          },
+          {
+            "start_ms": 130490,
+            "end_ms": 133720,
+            "type": "narrative",
+            "duration_ms": 3230,
+            "max_chars": 26,
+            "content": "【旁白】嘴上说着神经，手却被谢栖月死死抓住，扇子都抢不回来了"
+          },
+          {
+            "start_ms": 133720,
+            "end_ms": 136510,
+            "type": "narrative",
+            "duration_ms": 2790,
+            "max_chars": 22,
+            "content": "【旁白】这下猎人真变猎物了，纨绔少爷满脸都写着后悔"
+          },
+          {
+            "start_ms": 136510,
+            "end_ms": 137350,
+            "type": "original_sound",
+            "content": "{{原声|136510|137350|爷不跟你玩了}}"
+          },
+          {
+            "start_ms": 137350,
+            "end_ms": 137720,
+            "type": "narrative",
+            "duration_ms": 370,
+            "max_chars": 3,
+            "content": "【旁白】晚了"
+          }
+        ]
+      },
+      {
+        "seq": 15,
+        "beat": "Body (Beat 27) - 谢栖月追上拉走",
+        "entries": [
+          {
+            "start_ms": 137720,
+            "end_ms": 139840,
+            "type": "narrative",
+            "duration_ms": 2120,
+            "max_chars": 17,
+            "content": "【旁白】晏书澜拔腿就想跑，直接从轿子上跳了下去"
+          },
+          {
+            "start_ms": 139840,
+            "end_ms": 142000,
+            "type": "narrative",
+            "duration_ms": 2160,
+            "max_chars": 17,
+            "content": "【旁白】可谢栖月是谁？那可是真正上过战场的女将军"
+          },
+          {
+            "start_ms": 142000,
+            "end_ms": 144600,
+            "type": "narrative",
+            "duration_ms": 2600,
+            "max_chars": 21,
+            "content": "【旁白】只见红色嫁衣一闪，她直接踩着他的肩膀腾空而起"
+          },
+          {
+            "start_ms": 144600,
+            "end_ms": 146840,
+            "type": "narrative",
+            "duration_ms": 2240,
+            "max_chars": 18,
+            "content": "【旁白】晏书澜抬头一看，整个人都傻了"
+          },
+          {
+            "start_ms": 146840,
+            "end_ms": 149600,
+            "type": "narrative",
+            "duration_ms": 2760,
+            "max_chars": 22,
+            "content": "【旁白】谢栖月落在白马上，一把抓住他衣领就往马背上拽"
+          },
+          {
+            "start_ms": 149600,
+            "end_ms": 151500,
+            "type": "narrative",
+            "duration_ms": 1900,
+            "max_chars": 15,
+            "content": "【旁白】两人共骑一匹马，纨绔被安排得明明白白"
+          },
+          {
+            "start_ms": 151500,
+            "end_ms": 152100,
+            "type": "original_sound",
+            "content": "{{原声|151500|152100|你干什么}}"
+          },
+          {
+            "start_ms": 152100,
+            "end_ms": 152740,
+            "type": "narrative",
+            "duration_ms": 640,
+            "max_chars": 5,
+            "content": "【旁白】她四个字"
+          },
+          {
+            "start_ms": 152740,
+            "end_ms": 153860,
+            "type": "original_sound",
+            "content": "{{原声|152740|153860|回家成亲}}"
+          },
+          {
+            "start_ms": 153860,
+            "end_ms": 155520,
+            "type": "narrative",
+            "duration_ms": 1660,
+            "max_chars": 13,
+            "content": "【旁白】四个字把纨绔拿捏得死死的"
+          }
+        ]
+      },
+      {
+        "seq": 16,
+        "beat": "Body (Beat 28) - 街道追逐",
+        "entries": [
+          {
+            "start_ms": 155520,
+            "end_ms": 155690,
+            "type": "narrative",
+            "duration_ms": 170,
+            "max_chars": 0,
+            "content": ""
+          },
+          {
+            "start_ms": 155690,
+            "end_ms": 157040,
+            "type": "original_sound",
+            "content": "{{原声|155690|157040|我不成亲了 我不抢亲了}}"
+          },
+          {
+            "start_ms": 157040,
+            "end_ms": 157280,
+            "type": "narrative",
+            "duration_ms": 240,
+            "max_chars": 2,
+            "content": "【旁白】没用"
+          },
+          {
+            "start_ms": 157280,
+            "end_ms": 158440,
+            "type": "original_sound",
+            "content": "{{原声|157280|158440|少废话 坐稳了}}"
+          },
+          {
+            "start_ms": 158440,
+            "end_ms": 160800,
+            "type": "narrative",
+            "duration_ms": 2360,
+            "max_chars": 19,
+            "content": "【旁白】一声驾，白马载着两位新人就这么冲了出去"
+          },
+          {
+            "start_ms": 160800,
+            "end_ms": 163000,
+            "type": "narrative",
+            "duration_ms": 2200,
+            "max_chars": 18,
+            "content": "【旁白】晏书澜还在马上拼命喊不抢了，可谁听啊"
+          },
+          {
+            "start_ms": 163000,
+            "end_ms": 165600,
+            "type": "narrative",
+            "duration_ms": 2600,
+            "max_chars": 21,
+            "content": "【旁白】身后小弟举着抢亲牌子追得鞋都快跑掉了"
+          },
+          {
+            "start_ms": 165600,
+            "end_ms": 168960,
+            "type": "narrative",
+            "duration_ms": 3360,
+            "max_chars": 27,
+            "content": "【旁白】少爷去哪啊，快追——整条街都鸡飞狗跳，画面笑到头掉"
+          }
+        ]
+      },
+      {
+        "seq": 17,
+        "beat": "Body (Beat 29) - 父母祈祷",
+        "entries": [
+          {
+            "start_ms": 168960,
+            "end_ms": 172560,
+            "type": "narrative",
+            "duration_ms": 3600,
+            "max_chars": 29,
+            "content": "【旁白】另一边，晏家爹妈正在祠堂里跪得端端正正，跟祖宗汇报工作"
+          },
+          {
+            "start_ms": 172560,
+            "end_ms": 176960,
+            "type": "narrative",
+            "duration_ms": 4400,
+            "max_chars": 35,
+            "content": "【旁白】晏侯爷双手合十，一脸虔诚——儿子二十一了，京城没有姑娘敢嫁"
+          },
+          {
+            "start_ms": 176960,
+            "end_ms": 179960,
+            "type": "narrative",
+            "duration_ms": 3000,
+            "max_chars": 24,
+            "content": "【旁白】晏夫人在旁边翻了个白眼，来了一句「说重点」"
+          },
+          {
+            "start_ms": 179960,
+            "end_ms": 183360,
+            "type": "narrative",
+            "duration_ms": 3400,
+            "max_chars": 27,
+            "content": "【旁白】晏侯爷赶紧许愿，要品行端正、相貌上乘、窈窕淑女"
+          },
+          {
+            "start_ms": 183360,
+            "end_ms": 185960,
+            "type": "narrative",
+            "duration_ms": 2600,
+            "max_chars": 21,
+            "content": "【旁白】越说越离谱，恨不得把女神标准拉满"
+          },
+          {
+            "start_ms": 185960,
+            "end_ms": 190030,
+            "type": "narrative",
+            "duration_ms": 4070,
+            "max_chars": 32,
+            "content": "【旁白】晏夫人实在听不下去了，敲了他一下"
+          },
+          {
+            "start_ms": 190030,
+            "end_ms": 192030,
+            "type": "original_sound",
+            "content": "{{原声|190030|192030|这是拜宗 不是做梦}}"
+          },
+          {
+            "start_ms": 192030,
+            "end_ms": 196920,
+            "type": "narrative",
+            "duration_ms": 4890,
+            "max_chars": 39,
+            "content": "【旁白】晏侯爷一脸尴尬，默默降低标准，最后认真地对着牌位来了句"
+          },
+          {
+            "start_ms": 196920,
+            "end_ms": 199000,
+            "type": "original_sound",
+            "content": "{{原声|196920|199000|会喘气的儿媳吧}}"
+          }
+        ]
+      },
+      {
+        "seq": 18,
+        "beat": "Body (Beat 30) - 下人通报",
+        "entries": [
+          {
+            "start_ms": 199000,
+            "end_ms": 201560,
+            "type": "narrative",
+            "duration_ms": 2560,
+            "max_chars": 20,
+            "content": "【旁白】话音刚落，外面一个管家连滚带爬冲了进来"
+          },
+          {
+            "start_ms": 201560,
+            "end_ms": 204200,
+            "type": "original_sound",
+            "content": "{{原声|201560|204200|夫人 你们要的儿媳来了}}"
+          },
+          {
+            "start_ms": 204200,
+            "end_ms": 206520,
+            "type": "narrative",
+            "duration_ms": 2320,
+            "max_chars": 18,
+            "content": "【旁白】晏侯爷和晏夫人对视一眼，满脸不可思议"
+          },
+          {
+            "start_ms": 206520,
+            "end_ms": 207160,
+            "type": "original_sound",
+            "content": "{{原声|206520|207160|这么灵}}"
+          },
+          {
+            "start_ms": 207160,
+            "end_ms": 208440,
+            "type": "narrative",
+            "duration_ms": 1280,
+            "max_chars": 10,
+            "content": "【旁白】祖宗同城闪送是吧"
+          }
+        ]
+      },
+      {
+        "seq": 19,
+        "beat": "Body (Beat 31 闭环) - 谢栖月抱着晏书澜进门",
+        "entries": [
+          {
+            "start_ms": 208440,
+            "end_ms": 210960,
+            "type": "narrative",
+            "duration_ms": 2520,
+            "max_chars": 20,
+            "content": "【旁白】画面回到开头，红绣鞋踏上石板路"
+          },
+          {
+            "start_ms": 210960,
+            "end_ms": 214080,
+            "type": "narrative",
+            "duration_ms": 3120,
+            "max_chars": 25,
+            "content": "【旁白】谢栖月一手托背一手扶头，把纨绔少爷像抱孩子一样稳稳架住"
+          },
+          {
+            "start_ms": 214080,
+            "end_ms": 215560,
+            "type": "narrative",
+            "duration_ms": 1480,
+            "max_chars": 12,
+            "content": "【旁白】晏书澜挣扎无果，只能认命"
+          },
+          {
+            "start_ms": 215560,
+            "end_ms": 215640,
+            "type": "original_sound",
+            "content": "{{原声|215640|216520|放小爷下来}}"
+          },
+          {
+            "start_ms": 216920,
+            "end_ms": 220040,
+            "type": "original_sound",
+            "content": "{{原声|216920|220040|谢栖月 你敢这么对我 看我爹娘不打死你}}"
+          },
+          {
+            "start_ms": 220040,
+            "end_ms": 221039,
+            "type": "narrative",
+            "duration_ms": 999,
+            "max_chars": 8,
+            "content": "【旁白】巧了爹娘就在里面"
+          },
+          {
+            "start_ms": 221039,
+            "end_ms": 222200,
+            "type": "narrative",
+            "duration_ms": 1161,
+            "max_chars": 9,
+            "content": "【旁白】大门一推，恭迎入府"
+          },
+          {
+            "start_ms": 222200,
+            "end_ms": 225400,
+            "type": "narrative",
+            "duration_ms": 3200,
+            "max_chars": 26,
+            "content": "【旁白】女将军就这么抱着被裹成粽子的新郎官跨过大门，大步走进晏府"
+          },
+          {
+            "start_ms": 225400,
+            "end_ms": 226340,
+            "type": "narrative",
+            "duration_ms": 940,
+            "max_chars": 7,
+            "content": "【旁白】啪一下放在地上"
+          },
+          {
+            "start_ms": 226340,
+            "end_ms": 227340,
+            "type": "original_sound",
+            "content": "{{原声|226220|227340|你死定了}}"
+          },
+          {
+            "start_ms": 227340,
+            "end_ms": 227880,
+            "type": "narrative",
+            "duration_ms": 540,
+            "max_chars": 4,
+            "content": "【旁白】完美闭环"
+          }
+        ]
+      }
+    ],
+    "visual_srt": "1\n00:00:00,000 --> 00:00:03,640\n((视觉)) 开局暴击：女将军扛着新郎进家门\n\n2\n00:00:07,200 --> 00:00:08,080\n((视觉)) 求助无效.jpg\n\n3\n00:00:08,480 --> 00:00:11,600\n((视觉)) 搬救兵？爹妈就在里头等着呢\n\n4\n00:00:17,780 --> 00:00:18,900\n((视觉)) 「你死定了」← 这是新娘对新郎说的\n\n5\n00:00:19,440 --> 00:00:21,440\n((视觉)) ⏪ 15分钟前\n\n6\n00:00:21,440 --> 00:00:24,840\n((视觉)) 京城第一纨绔·晏书澜 高调出场\n\n7\n00:00:31,880 --> 00:00:34,400\n((视觉)) 十个手指全是宝石戒指 壕无人性\n\n8\n00:00:36,920 --> 00:00:39,400\n((视觉)) 京城第一纨绔 名不虚传\n\n9\n00:00:45,910 --> 00:00:50,510\n((视觉)) 「美娇娘听好了，爷来抢个亲」← 经典名场面\n\n10\n00:00:62,650 --> 00:00:66,210\n((视觉)) 原来只是假抢亲 给情敌添堵\n\n11\n00:01:13,860 --> 00:01:19,380\n((视觉)) 「是个美人，可惜是个瞎子」→ 当场挑衅\n\n12\n00:01:23,630 --> 00:01:24,790\n((视觉)) 「嫁给小爷」← 他不知道自己在挖坑\n\n13\n00:01:25,560 --> 00:01:31,680\n((视觉)) 闪回前世：丈夫大婚夜出轨丫鬟\n\n14\n00:01:37,910 --> 00:01:40,910\n((视觉)) 谢栖月心想：嫁给他死对头 也不错\n\n15\n00:01:46,670 --> 00:01:48,950\n((视觉)) 「吉时已过，撤」← 纨绔想跑了\n\n16\n00:01:58,520 --> 00:01:59,960\n((视觉)) 谢栖月手持匕首：谁说我不乐意？\n\n17\n00:02:05,720 --> 00:02:06,440\n((视觉)) 两个字：我嫁。全场石化\n\n18\n00:02:09,930 --> 00:02:10,490\n((视觉)) 「神经」← 此刻慌得一批\n\n19\n00:02:16,510 --> 00:02:17,350\n((视觉)) 「爷不跟你玩了」← 说完就跑\n\n20\n00:02:22,000 --> 00:02:24,600\n((视觉)) 女将军穿着嫁衣腾空而起 武力值拉满\n\n21\n00:02:32,740 --> 00:02:33,860\n((视觉)) 「回家成亲」← 霸气四个字\n\n22\n00:02:37,280 --> 00:02:38,440\n((视觉)) 「少废话，坐稳了」← 请系好安全带\n\n23\n00:02:43,000 --> 00:02:48,960\n((视觉)) 小弟追着喊「少爷去哪啊」画面喜感拉满\n\n24\n00:02:48,960 --> 00:02:52,560\n((视觉)) 与此同时：晏家爹妈跪在祠堂许愿\n\n25\n00:03:03,360 --> 00:03:05,960\n((视觉)) 许愿标准从「窈窕淑女」降到「会喘气就行」\n\n26\n00:03:10,030 --> 00:03:12,030\n((视觉)) 「这是拜宗 不是做梦」← 晏夫人吐槽\n\n27\n00:03:16,920 --> 00:03:19,000\n((视觉)) 「会喘气的儿媳吧」← 标准降到地心\n\n28\n00:03:21,560 --> 00:03:24,200\n((视觉)) 管家飞奔进来：儿媳来了！\n\n29\n00:03:26,520 --> 00:03:27,160\n((视觉)) 「这么灵？」← 祖宗：同城闪送\n\n30\n00:03:28,440 --> 00:03:31,400\n((视觉)) 画面回到开头 · 完美闭环\n\n31\n00:03:36,400 --> 00:03:37,400\n((视觉)) 女将军抱着新郎跨过门槛 排面十足\n\n32\n00:03:46,220 --> 00:03:47,340\n((视觉)) 结尾再来一遍「你死定了」余韵无穷\n"
+  }
